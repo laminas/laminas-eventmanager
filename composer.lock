@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "2b8d463776b798dfc2cfcfb80e2bcece",
+    "content-hash": "a932c15ed43ae18a176dfb3215e84475",
     "packages": [],
     "packages-dev": [
         {
@@ -907,16 +907,16 @@
         },
         {
             "name": "boundwize/structarmed",
-            "version": "0.24.13",
+            "version": "0.25.0",
             "source": {
                 "type": "git",
                 "url": "https://github.com/boundwize/structarmed.git",
-                "reference": "80e4818be53f1548549d5888c5495f342db16965"
+                "reference": "fd4e6c152fbcf487baed78ca9fb36ea3f983c341"
             },
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/80e4818be53f1548549d5888c5495f342db16965",
-                "reference": "80e4818be53f1548549d5888c5495f342db16965",
+                "url": "https://api.github.com/repos/boundwize/structarmed/zipball/fd4e6c152fbcf487baed78ca9fb36ea3f983c341",
+                "reference": "fd4e6c152fbcf487baed78ca9fb36ea3f983c341",
                 "shasum": ""
             },
             "require": {
@@ -980,7 +980,7 @@
             ],
             "support": {
                 "issues": "https://github.com/boundwize/structarmed/issues",
-                "source": "https://github.com/boundwize/structarmed/tree/0.24.13"
+                "source": "https://github.com/boundwize/structarmed/tree/0.25.0"
             },
             "funding": [
                 {
@@ -992,8 +992,8 @@
                     "type": "patreon"
                 }
             ],
-            "time": "2026-12-25T07:48:50+00:00",
-            "published-time": "2026-12-25T07:49:18+00:00"
+            "time": "2026-12-28T15:24:45+00:00",
+            "published-time": "2026-12-28T15:25:10+00:00"
         },
         {
             "name": "carthage-software/mago",
